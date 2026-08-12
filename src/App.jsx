@@ -4,8 +4,8 @@ function App() {
   return (
     <div className="app">
       <LinuxTerminal
-        username="rittam"
-        hostname="ubuntu"
+        username="user"
+        hostname="linux"
         height={600}
       />
     </div>
